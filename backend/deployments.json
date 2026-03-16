@@ -1,0 +1,19 @@
+{
+  "somniaTestnet": {
+    "chainId": 50312,
+    "contracts": {
+      "WSOMI": "0x52e24A95d216610A1ac61d65102249495421298A",
+      "UniswapV2Factory": "0xC69c2f30731530E0e128Df363df90BcbFA5bDD0a",
+      "UniswapV2Router02": "0x11f79117F07f2F81A0751A82B8f4487352C74C67",
+      "SomniaFactory": "0x167DfC65C90288b0F69E836919501d5B8cCd5788",
+      "SomniaTunnel": "0x6Adc25e95651C59aa74DC94F4eC9549783cf1bf3"
+    }
+  },
+  "baseSepolia": {
+    "chainId": 84532,
+    "contracts": {
+      "BaseTokenFactory": "0xC713FC14Aaebe2Ab3fB2B37084a718335BBC6dB0",
+      "BaseTunnel": "0x305a7A1AC0568976cf757c8aF291a5440EaeC3A3"
+    }
+  }
+}
